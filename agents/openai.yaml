@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lark Report Publisher"
+  short_description: "Publish Markdown or report files to Feishu"
+  default_prompt: "Use $lark-report-publisher to publish a finished report or local artifact to Feishu."
