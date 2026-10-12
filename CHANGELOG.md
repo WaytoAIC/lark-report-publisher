@@ -6,6 +6,14 @@ The format is intentionally simple and optimized for release notes and repositor
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-10-12
+
+### Changed
+
+- SKILL.md no longer contains a local absolute path.
+
+## [0.1.0] - 2026-04-03
+
 ### Added
 
 - Initial `lark-report-publisher` skill

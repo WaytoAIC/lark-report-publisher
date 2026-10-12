@@ -92,7 +92,7 @@ description: Publish finished monitoring outputs, Markdown reports, and local re
 优先调用：
 
 ```bash
-python3 /Users/wesleyzane/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py ...
+python3 ~/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py ...
 ```
 
 核心参数：
@@ -112,23 +112,23 @@ python3 /Users/wesleyzane/.codex/skills/lark-report-publisher/scripts/publish_to
 
 ```bash
 # 把 Markdown 发布成个人知识库文档
-python3 /Users/wesleyzane/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py \
+python3 ~/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py \
   --markdown "## 今日摘要\n\n- 指标稳定" \
   --title "竞品日报"
 
 # 追加到已有飞书文档
-python3 /Users/wesleyzane/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py \
+python3 ~/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py \
   --input-file ./outputs/daily-report.md \
   --doc "https://xxx.feishu.cn/docx/ABC123"
 
 # 模糊检索知识库位置后创建文档
-python3 /Users/wesleyzane/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py \
+python3 ~/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py \
   --input-file ./outputs/weekly-report.md \
   --title "品牌周报" \
   --destination-query "日报归档"
 
 # 上传 PDF 到 Drive
-python3 /Users/wesleyzane/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py \
+python3 ~/.codex/skills/lark-report-publisher/scripts/publish_to_lark.py \
   --input-file ./outputs/review.pdf \
   --publish-mode file \
   --title "直播复盘"
